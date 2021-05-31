@@ -13,4 +13,6 @@
 [pipコマンドが壊れた件](https://qiita.com/n_kats_/items/b8f770491e7489549cc8)<br>
 [Windows10 でpip をupgrade したら「ModuleNotFoundError: No module named 'pip'」が発生するようになった](https://qiita.com/yasthon/items/954dc1aef9752838a0f0)<br>
 3. ```pip install --user pipenv```をする<br>
-成功した
+成功した<br>
+4. パスを通す<br>
+パスが通っていなかったので、パスを通して完了
