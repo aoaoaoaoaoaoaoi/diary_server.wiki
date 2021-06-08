@@ -16,3 +16,14 @@
 成功した<br>
 4. パスを通す<br>
 パスが通っていなかったので、パスを通して完了
+
+# 指定バージョン違いのエラー
+```
+$ pipenv install
+Warning: Python 3.8.2 was not found on your system...
+Neither 'pyenv' nor 'asdf' could be found to install Python.
+You can specify specific versions of Python with:
+$ pipenv --python path\to\python
+```
+Pipfileで指定していたpythonのバージョンが手元に入っているものと異なっていたために発生<br>
+ファイルのバージョンを手元あるものと書き換えて完了
