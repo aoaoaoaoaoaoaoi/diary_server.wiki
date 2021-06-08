@@ -27,3 +27,11 @@ $ pipenv --python path\to\python
 ```
 Pipfileで指定していたpythonのバージョンが手元に入っているものと異なっていたために発生<br>
 ファイルのバージョンを手元あるものと書き換えて完了
+
+# バージョン違いの警告
+```python --version```で出たのが```Python 3.6.6rc1```だったのでPipefileでこれを指定したが以下の警告が出た<br>
+```
+Warning: Your Pipfile requires python_version 3.6.6rc1, but you are using 3.6.6
+$ pipenv --rm and rebuilding the virtual environment may resolve the issue.
+```
+原因不明だが、バージョンを```3.6.6```にすると成功した
