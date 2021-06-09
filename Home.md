@@ -35,9 +35,3 @@ Warning: Your Pipfile requires python_version 3.6.6rc1, but you are using 3.6.6
 $ pipenv --rm and rebuilding the virtual environment may resolve the issue.
 ```
 原因不明だが、バージョンを```3.6.6```にすると成功した
-
-# docker build
-docker tool box を立ち上げていなかったのでエラーが発生した
-```
-A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond.
-```
